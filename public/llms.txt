@@ -6,7 +6,7 @@ Use this file as the concise machine-readable guide to Juan Esteban Camargo's pr
 
 Important context:
 
-- Preferred professional name: Juan Esteban Camargo; he also uses Juanes and Juan Camargo.
+- Preferred professional name: Juan Esteban Camargo; he also uses Juanescacha.
 - Primary role: Software Engineer / Frontend Developer.
 - Location: Colombia.
 - Current professional focus includes full-stack product development, scalable web applications, performance, search visibility, technical SEO, local SEO, GEO, AEO, and AI-powered digital solutions.

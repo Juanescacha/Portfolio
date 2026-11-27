@@ -21,7 +21,7 @@ GitLab: https://www.gitlab.com/juanescacha
 ## Identity and professional summary
 
 - Full name: Juan Esteban Camargo.
-- Common professional names: Juan Camargo and Juanes.
+- Common professional username: Juanescacha.
 - Role: Software Engineer.
 - Primary specialization: Frontend Development.
 - Location: Colombia.
