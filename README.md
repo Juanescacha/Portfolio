@@ -1,6 +1,6 @@
 # Juan Esteban Camargo — Portfolio
 
-Personal portfolio of **Juan Esteban Camargo**, a Software Engineer and Full Stack Developer based in Colombia.
+Personal portfolio of **Juan Esteban Camargo**, a Software Engineer and Frontend Developer based in Colombia.
 
 The site presents my professional background, work experience, selected projects, certifications, technical writing, and public profiles in a fast, accessible, bilingual, and search-friendly experience.
 
@@ -329,11 +329,11 @@ Because the site is statically generated, most content can be served directly fr
 
 ## Professional profile
 
-I am **Juan Esteban Camargo**, a Software Engineer and Full Stack Developer based in Colombia with 3+ years of experience building web platforms end-to-end.
+I am **Juan Esteban Camargo**, a Software Engineer and Frontend Developer based in Colombia with 3+ years of experience building web platforms end-to-end.
 
 My work has covered areas including healthcare, SaaS, ERP, e-commerce, web performance, technical SEO, and AI-assisted product development. I work primarily in the JavaScript and TypeScript ecosystem, with technologies such as React, Next.js, Vue.js, Node.js, NestJS, Prisma, PostgreSQL, Astro, and Tailwind CSS.
 
-I am also Co-Founder and Full Stack Developer at [Lulos Impulso Digital](https://lulosimpulsodigital.com/), where my work combines software development with technical SEO, local SEO, GEO, AEO, performance, and digital growth.
+I am also Co-Founder and Fullstack Developer at [Lulos Impulso Digital](https://lulosimpulsodigital.com/), where my work combines software development with technical SEO, local SEO, GEO, AEO, performance, and digital growth.
 
 ---
 
@@ -359,6 +359,6 @@ Portfolio content, personal information, project descriptions, branding, and vis
 ## Author
 
 **Juan Esteban Camargo**  
-Software Engineer · Full Stack Developer
+Software Engineer · Frontend Developer
 
 [Portfolio](https://juanescacha.dev/) · [GitHub](https://github.com/Juanescacha/) · [LinkedIn](https://www.linkedin.com/in/juanescacha/)

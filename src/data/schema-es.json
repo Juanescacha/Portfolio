@@ -6,7 +6,7 @@
 			"@id": "https://juanescacha.dev/es/#profile-page",
 			"url": "https://juanescacha.dev/es/",
 			"name": "Juan Esteban Camargo | Software Engineer",
-			"description": "Juan Esteban Camargo es un ingeniero de software y desarrollador Full Stack radicado en Colombia, con más de 3 años de experiencia construyendo plataformas web escalables.",
+			"description": "Juan Esteban Camargo es un ingeniero de software y desarrollador Frontend radicado en Colombia, con más de 3 años de experiencia construyendo plataformas web escalables.",
 			"inLanguage": "es",
 			"isPartOf": {
 				"@id": "https://juanescacha.dev/#website"
@@ -36,7 +36,7 @@
 			"image": {
 				"@id": "https://juanescacha.dev/#profile-image"
 			},
-			"description": "Juan Esteban Camargo es un ingeniero de software y desarrollador Full Stack radicado en Colombia, con más de 3 años de experiencia construyendo plataformas web escalables.",
+			"description": "Juan Esteban Camargo es un ingeniero de software y desarrollador Frontend radicado en Colombia, con más de 3 años de experiencia construyendo plataformas web escalables.",
 			"jobTitle": "Software Engineer",
 			"sameAs": [
 				"https://github.com/Juanescacha/",
