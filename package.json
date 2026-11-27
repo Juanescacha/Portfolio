@@ -12,24 +12,24 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^6.0.5",
+    "@astrojs/react": "7.1.9",
     "@floating-ui/dom": "^1.8.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "astro": "^7.2.10",
+    "@vercel/speed-insights": "^2.1.1",
+    "astro": "7.4.13",
     "astro-icon": "^1.2.0",
-    "marked": "^18.0.11",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3"
+    "marked": "^18.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.11",
+    "@biomejs/biome": "^2.6.9",
     "@iconify-json/ant-design": "^1.2.9",
-    "@iconify-json/simple-icons": "^1.2.94"
+    "@iconify-json/simple-icons": "^1.2.104"
   }
 }
